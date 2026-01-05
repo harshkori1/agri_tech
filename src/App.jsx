@@ -89,17 +89,13 @@ const FarmerMarketPlatform = () => {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="bg-white rounded-lg shadow-lg p-6 mb-6">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center">
             <div>
               <h1 className="text-3xl font-bold text-green-800 flex items-center gap-2">
                 <TrendingUp className="w-8 h-8" />
-                KisanBazar - Smart Market Platform
+                Smart Farm Market Platform
               </h1>
               <p className="text-gray-600 mt-2">Empowering farmers with data-driven insights</p>
-            </div>
-            <div className="text-right">
-              <p className="text-sm text-gray-600">Today's Date</p>
-              <p className="text-lg font-semibold text-green-700">January 5, 2025</p>
             </div>
           </div>
         </div>
